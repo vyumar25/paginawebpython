@@ -1,0 +1,160 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RELIABLE ELECTRICAL SERVICES</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #f1c40f; /* Amarillo eléctrico */
+            --text-color: #333;
+            --bg-color: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 6px solid var(--accent-color);
+        }
+
+        .logo-container {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .logo-container img {
+            display: block;
+            margin: 0 auto 12px auto;
+        }
+
+        .brand-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin: 0;
+            color: var(--primary-color);
+            letter-spacing: 0.5px;
+        }
+
+        .dynamic-header {
+            background-color: #fff9db;
+            padding: 15px;
+            border-left: 4px solid var(--accent-color);
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+
+        h1, h2 {
+            color: var(--primary-color);
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            margin-top: 0;
+        }
+
+        h2 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .feature-box {
+            background: #f1f2f6;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 5px;
+            color: var(--primary-color);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .footer-banner {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-style: italic;
+            color: #7f8c8d;
+        }
+
+        .highlight {
+            color: #d35400;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <div class="logo-container">
+            <img src="{% static 'logotipoSemerene.jpg' %}" alt="RELIABLE ELECTRICAL SERVICES" width="300" height="150">
+            <h1 class="brand-title">RELIABLE ELECTRICAL SERVICES</h1>
+        </div>
+        
+        {% if titulo_principal %}
+            <div class="dynamic-header">
+                <h2>{{ titulo_principal }}</h2>
+                <p>{{ descripcion }}</p>
+            </div>
+        {% endif %}
+
+        <h2>Need a trusted electrician?</h2>
+        <p>We've got you covered!</p>
+
+        <h2>Our Services</h2>
+        <ul>
+            <li>Residential & Commercial Electrical Work</li>
+            <li>Electrical Repairs & Troubleshooting</li>
+            <li>Ceiling fan installation & Upgrades</li> 
+            <li>Outlet & Switch Replacement</li>
+            <li>Panel Upgrades & Maintenance</li> 
+            <li>New Construction & Remodeling Projects</li>
+        </ul>
+
+        <div class="features">
+            <div class="feature-box">⚡ Licensed & Professional</div>
+            <div class="feature-box">⭐ Quality Workmanship</div>
+            <div class="feature-box">💼 Affordable Rates</div>
+        </div>
+        
+        <div class="footer-banner">
+            <p class="highlight">No job is too big or too small!</p>
+            <p>Powering your home and business safely and efficiently</p>
+            <p>Phone numbers : (281) 989-0033, (832) 545-4502</p>
+            <p>Residential - Commercial - Industrial</p>
+            <p>Serving Conroe, Willis & The Woodlands 24/7</p>  
+        </div>
+
+    </main>
+
+</body>
+</html>
