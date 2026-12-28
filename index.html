@@ -3,32 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RELIABLE ELECTRICAL SERVICES</title>
+
+    <title>INTEGRITY PROFESSIONAL ELECTRICAL SERVICES | Conroe, Willis & The Woodlands, TX</title>
+
     <link rel="icon" href="pages/static/logotipoSemerene.jpg" type="image/jpeg">
-    <meta name="description" content="Licensed electrician serving Conroe, Willis, and The Woodlands, TX. Residential, commercial, and industrial electrical services. Call (281) 989-0033 or (832) 545-4502.">
+
+    <meta name="description" content="INTEGRITY PROFESSIONAL ELECTRICAL SERVICES provides residential, commercial and industrial electrical services in Conroe, Willis and The Woodlands, Texas. Call (281) 909-0033 or (832) 545-4502.">
+
+    <meta name="keywords" content="electrician, electrical services, Conroe TX, Willis TX, The Woodlands TX, residential electrician, commercial electrician, industrial electrician">
+
+    <meta name="author" content="INTEGRITY PROFESSIONAL ELECTRICAL SERVICES">
+
+    <meta name="robots" content="index, follow">
+
     <link rel="canonical" href="https://vyumar25.github.io/paginawebpython/">
+
+    <meta name="theme-color" content="#2c3e50">
+
+    <!-- BUSINESS INFORMATION FOR GOOGLE -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Electrician",
-      "name": "Integrity Professional Electrical Service",
+      "name": "INTEGRITY PROFESSIONAL ELECTRICAL SERVICES",
       "url": "https://vyumar25.github.io/paginawebpython/",
       "image": "https://vyumar25.github.io/paginawebpython/pages/static/logotipoSemerene.jpg",
-      "telephone": ["+1-281-989-0033", "+1-832-545-4502"],
-      "areaServed": [
-        { "@type": "City", "name": "Conroe", "addressRegion": "TX" },
-        { "@type": "City", "name": "Willis", "addressRegion": "TX" },
-        { "@type": "City", "name": "The Woodlands", "addressRegion": "TX" }
+      "telephone": [
+        "+1-281-909-0033",
+        "+1-832-545-4502"
       ],
-      "openingHours": "Mo-Su 00:00-23:59"
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Conroe",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Willis",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "The Woodlands",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        }
+      ]
     }
     </script>
+
     <style>
         :root {
             --primary-color: #2c3e50;
-            --accent-color: #f1c40f; /* Amarillo eléctrico */
-            --text-color: #333;
+            --accent-color: #f1c40f;
+            --text-color: #333333;
             --bg-color: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
         }
 
         body {
@@ -37,32 +79,34 @@
             color: var(--text-color);
             background-color: var(--bg-color);
             margin: 0;
-            padding: 0;
+            padding: 15px;
         }
 
         .container {
-            max-width: 800px;
-            margin: 40px auto;
+            max-width: 900px;
+            margin: 30px auto;
             padding: 30px;
             background: #ffffff;
             border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
             border-top: 6px solid var(--accent-color);
         }
 
         .logo-container {
             text-align: center;
-            margin-bottom: 24px;
+            margin-bottom: 25px;
         }
 
         .logo-container img {
             display: block;
-            margin: 0 auto 12px auto;
+            margin: 0 auto 15px;
+            max-width: 100%;
+            height: auto;
         }
 
         .brand-title {
             text-align: center;
-            font-size: 2.2rem;
+            font-size: 2rem;
             margin: 0;
             color: var(--primary-color);
             letter-spacing: 0.5px;
@@ -73,14 +117,17 @@
         }
 
         h1 {
-            font-size: 2.3rem;
-            margin-top: 0;
+            font-size: 2.2rem;
         }
 
         h2 {
-            border-bottom: 2px solid #eee;
+            border-bottom: 2px solid #eeeeee;
             padding-bottom: 10px;
             margin-top: 30px;
+        }
+
+        p {
+            font-size: 1.05rem;
         }
 
         .features {
@@ -92,7 +139,7 @@
 
         .feature-box {
             background: #f1f2f6;
-            padding: 15px;
+            padding: 20px 15px;
             text-align: center;
             font-weight: bold;
             border-radius: 5px;
@@ -100,70 +147,191 @@
         }
 
         ul {
-            padding-left: 20px;
+            padding-left: 25px;
         }
 
         li {
-            margin-bottom: 8px;
+            margin-bottom: 10px;
         }
 
         .footer-banner {
             text-align: center;
             margin-top: 40px;
             padding-top: 20px;
-            border-top: 1px solid #eee;
-            font-style: italic;
-            color: #7f8c8d;
+            border-top: 1px solid #eeeeee;
+            color: #555555;
         }
 
         .footer-banner a {
             color: var(--primary-color);
-            font-style: normal;
             font-weight: bold;
             text-decoration: none;
+        }
+
+        .footer-banner a:hover {
+            color: #d35400;
+            text-decoration: underline;
         }
 
         .highlight {
             color: #d35400;
             font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white !important;
+            padding: 12px 22px;
+            margin: 8px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-button:hover {
+            background: #1a252f;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px auto;
+                padding: 20px 15px;
+            }
+
+            .brand-title {
+                font-size: 1.6rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <main class="container">
-        <div class="logo-container">
-            <img src="pages/static/logotipoSemerene.jpg" alt="RELIABLE ELECTRICAL SERVICES" width="300" height="150">
-            <h1 class="brand-title">RELIABLE ELECTRICAL SERVICES</h1>
-        </div>
 
-        <h2>Need a trusted electrician?</h2>
-        <p>We've got you covered!</p>
+        <header class="logo-container">
 
-        <h2>Our Services</h2>
-        <ul>
-            <li>Residential & Commercial Electrical Work</li>
-            <li>Electrical Repairs & Troubleshooting</li>
-            <li>Ceiling fan installation & Upgrades</li>
-            <li>Outlet & Switch Replacement</li>
-            <li>Panel Upgrades & Maintenance</li>
-            <li>New Construction & Remodeling Projects</li>
-        </ul>
+            <img
+                src="pages/static/logotipoSemerene.jpg"
+                alt="INTEGRITY PROFESSIONAL ELECTRICAL SERVICES logo"
+                width="300"
+                height="150"
+            >
 
-        <div class="features">
-            <div class="feature-box">⚡ Licensed & Professional</div>
-            <div class="feature-box">⭐ Quality Workmanship</div>
-            <div class="feature-box">💼 Affordable Rates</div>
-        </div>
+            <h1 class="brand-title">
+                INTEGRITY PROFESSIONAL ELECTRICAL SERVICES
+            </h1>
 
-        <div class="footer-banner">
-            <p class="highlight">No job is too big or too small!</p>
-            <p>Powering your home and business safely and efficiently</p>
-            <p>Phone numbers : <a href="tel:+12819890033">(281) 989-0033</a>, <a href="tel:+18325454502">(832) 545-4502</a></p>
-            <p>Residential - Commercial - Industrial</p>
-            <p>Serving Conroe, Willis & The Woodlands 24/7</p>
-        </div>
+        </header>
+
+        <section>
+            <h2>Need a Trusted Professional Electrician?</h2>
+
+            <p>
+                We've got you covered! We provide professional electrical
+                services with quality workmanship, reliability and safety.
+            </p>
+        </section>
+
+        <section>
+            <h2>Our Electrical Services</h2>
+
+            <ul>
+                <li>Residential & Commercial Electrical Work</li>
+                <li>Industrial Electrical Services</li>
+                <li>Electrical Repairs & Troubleshooting</li>
+                <li>Ceiling Fan Installation & Upgrades</li>
+                <li>Outlet & Switch Replacement</li>
+                <li>Electrical Panel Upgrades & Maintenance</li>
+                <li>New Construction & Remodeling Projects</li>
+                <li>Electrical Inspections & Maintenance</li>
+            </ul>
+        </section>
+
+        <section class="features">
+
+            <div class="feature-box">
+                ⚡ Licensed & Professional
+            </div>
+
+            <div class="feature-box">
+                ⭐ Quality Workmanship
+            </div>
+
+            <div class="feature-box">
+                💼 Competitive Rates
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Contact Us Today!</h2>
+
+            <p>
+                Need electrical assistance? Contact us for professional
+                service and a consultation.
+            </p>
+
+            <div style="text-align:center;">
+
+                <a class="contact-button" href="tel:+12819090033">
+                    Call (281) 909-0033
+                </a>
+
+                <a class="contact-button" href="tel:+18325454502">
+                    Call (832) 545-4502
+                </a>
+
+            </div>
+        </section>
+
+        <footer class="footer-banner">
+
+            <p class="highlight">
+                No Job Is Too Big or Too Small!
+            </p>
+
+            <p>
+                Powering Your Home and Business Safely and Efficiently.
+            </p>
+
+            <p>
+                Residential - Commercial - Industrial
+            </p>
+
+            <p>
+                Proudly Serving Conroe, Willis & The Woodlands, Texas.
+            </p>
+
+            <p>
+                Phone:
+                <a href="tel:+12819090033">(281) 909-0033</a>
+                |
+                <a href="tel:+18325454502">(832) 545-4502</a>
+            </p>
+
+            <p>
+                © 2026 INTEGRITY PROFESSIONAL ELECTRICAL SERVICES.
+                All Rights Reserved.
+            </p>
+
+        </footer>
 
     </main>
+
 </body>
 </html>
